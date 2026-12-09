@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="dapurBg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FCFAF6"/>
+      <stop offset="70%" stop-color="#F3ECE2"/>
+      <stop offset="100%" stop-color="#E5D9CB"/>
+    </radialGradient>
+    <linearGradient id="carrotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="50%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <filter id="vegShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#2D1609" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#dapurBg)"/>
+
+  <!-- Rustic Kitchen Cutting Board & Market Fresh Ingredients (Blog 1 Photo) -->
+  <g filter="url(#vegShadow)">
+    <!-- Wooden board -->
+    <rect x="70" y="60" width="460" height="330" rx="20" fill="#D4A373" stroke="#8C5C1E" stroke-width="4"/>
+    <rect x="80" y="70" width="440" height="310" rx="14" fill="#EADCCB" stroke="#CA9B68" stroke-dasharray="4,4"/>
+
+    <!-- 1. Fresh Leafy Greens (Sayuran Hijau Segar) on the left -->
+    <g transform="translate(160, 210)">
+      <path d="M-60 80 C-80 -40 -30 -100 20 -70 C-20 -20 0 40 -60 80 Z" fill="#15803D"/>
+      <path d="M-40 80 C-50 -20 10 -80 50 -40 C10 0 20 50 -40 80 Z" fill="#16A34A"/>
+      <path d="M-20 80 C0 -10 30 -60 70 -20 C30 20 40 60 -20 80 Z" fill="#22C55E"/>
+      <path d="M-50 70 Q-10 -10 20 -60" stroke="#86EFAC" stroke-width="2" fill="none"/>
+      <path d="M-30 75 Q10 0 45 -30" stroke="#86EFAC" stroke-width="2" fill="none"/>
+    </g>
+
+    <!-- 2. Plump Fresh Carrots (Wortel Segar) in Center -->
+    <g transform="translate(290, 220) rotate(-25)">
+      <!-- Carrot 1 -->
+      <path d="M-20 -80 C-15 -90 15 -90 20 -80 L6 90 C2 100 -2 100 -6 90 Z" fill="url(#carrotGrad)"/>
+      <path d="M-10 -60 Q0 -65 10 -60" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <path d="M-12 -20 Q0 -25 12 -20" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <path d="M-8 20 Q0 15 8 20" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <path d="M-6 60 Q0 55 6 60" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <!-- Green Carrot Tops -->
+      <path d="M0 -85 Q-20 -125 -40 -140 Q-20 -115 0 -95" stroke="#15803D" stroke-width="3" fill="none"/>
+      <path d="M0 -85 Q0 -130 5 -150 Q10 -120 0 -95" stroke="#16A34A" stroke-width="3" fill="none"/>
+      <path d="M0 -85 Q20 -125 35 -135 Q15 -115 0 -95" stroke="#15803D" stroke-width="3" fill="none"/>
+    </g>
+
+    <!-- Carrot 2 angled beside -->
+    <g transform="translate(340, 240) rotate(-10)">
+      <path d="M-18 -70 C-12 -80 12 -80 18 -70 L5 80 C2 90 -2 90 -5 80 Z" fill="url(#carrotGrad)"/>
+      <path d="M-8 -40 Q0 -45 8 -40" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <path d="M-10 0 Q0 -5 10 0" stroke="#9A3412" stroke-width="2" fill="none"/>
+      <path d="M-6 40 Q0 35 6 40" stroke="#9A3412" stroke-width="2" fill="none"/>
+    </g>
+
+    <!-- 3. Garlic Bulbs & Red Shallots (Bawang Putih & Bawang Merah) on Right -->
+    <g transform="translate(420, 260)">
+      <!-- Garlic Bulb 1 (White/Cream) -->
+      <g transform="translate(-20, -20)">
+        <circle cx="0" cy="0" r="28" fill="#FFFDF8" stroke="#E2E8F0" stroke-width="1.5"/>
+        <path d="M0 -28 C-12 -12 -12 12 0 28" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
+        <path d="M0 -28 C12 -12 12 12 0 28" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
+        <circle cx="0" cy="-28" r="3" fill="#D4A373"/>
+      </g>
+      <!-- Garlic Bulb 2 -->
+      <g transform="translate(30, -10)">
+        <circle cx="0" cy="0" r="24" fill="#FFFDF8" stroke="#E2E8F0" stroke-width="1.5"/>
+        <path d="M0 -24 C-10 -10 -10 10 0 24" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
+        <path d="M0 -24 C10 -10 10 10 0 24" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
+        <circle cx="0" cy="-24" r="2.5" fill="#D4A373"/>
+      </g>
+
+      <!-- Shallots (Bawang Merah Ungu Khas Masakan Jawa) -->
+      <g transform="translate(-15, 40)">
+        <ellipse cx="0" cy="0" rx="20" ry="24" fill="#9D174D" stroke="#831843" stroke-width="1.5"/>
+        <path d="M0 -24 C-8 -8 -8 8 0 24" stroke="#BE185D" stroke-width="1.5" fill="none"/>
+        <path d="M0 -24 C8 -8 8 8 0 24" stroke="#BE185D" stroke-width="1.5" fill="none"/>
+        <circle cx="0" cy="-24" r="2" fill="#78350F"/>
+      </g>
+
+      <g transform="translate(25, 45)">
+        <ellipse cx="0" cy="0" rx="18" ry="22" fill="#BE123C" stroke="#9F1239" stroke-width="1.5"/>
+        <path d="M0 -22 C-7 -7 -7 7 0 22" stroke="#E11D48" stroke-width="1.5" fill="none"/>
+        <circle cx="0" cy="-22" r="2" fill="#78350F"/>
+      </g>
+
+      <!-- Fresh Red Chili Peppers (Cabe Merah Besar) -->
+      <path d="M-80 50 Q-40 85 10 65 Q-20 60 -80 50 Z" fill="#DC2626" stroke="#B91C1C" stroke-width="1.5"/>
+      <path d="M-80 50 Q-88 45 -92 38" stroke="#15803D" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+</svg>

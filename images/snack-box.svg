@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="snackPlateBg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FCFAF6"/>
+      <stop offset="70%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#E8DCCB"/>
+    </radialGradient>
+    <linearGradient id="kraftBoxSnack2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4A373"/>
+      <stop offset="60%" stop-color="#B48253"/>
+      <stop offset="100%" stop-color="#8C5C1E"/>
+    </linearGradient>
+    <filter id="boxDropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#3A1C08" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#snackPlateBg)"/>
+
+  <!-- Open Catering Snack Box Display with Rich Assortment -->
+  <g filter="url(#boxDropShadow)">
+    <!-- Eco Box Shell -->
+    <rect x="75" y="55" width="450" height="340" rx="18" fill="url(#kraftBoxSnack2)" stroke="#78350F" stroke-width="3"/>
+    <rect x="85" y="65" width="430" height="320" rx="14" fill="#FAF5ED"/>
+
+    <!-- Inside Doily Paper Liner -->
+    <rect x="95" y="75" width="410" height="300" rx="10" fill="#FFFFFF" stroke="#EADCCB" stroke-dasharray="4,4"/>
+
+    <!-- 1. Kue Lapis Pelangi / Beras (Vibrant Multi-layer Slices) -->
+    <g transform="translate(165, 150) rotate(-10)">
+      <g transform="skewX(-15)">
+        <rect x="-45" y="-35" width="90" height="12" fill="#EF4444" rx="2"/>
+        <rect x="-45" y="-23" width="90" height="10" fill="#FFFDF8"/>
+        <rect x="-45" y="-13" width="90" height="12" fill="#22C55E"/>
+        <rect x="-45" y="-1" width="90" height="10" fill="#FFFDF8"/>
+        <rect x="-45" y="9" width="90" height="12" fill="#EAB308"/>
+        <rect x="-45" y="21" width="90" height="10" fill="#EC4899"/>
+        <rect x="-45" y="31" width="90" height="12" fill="#8B5CF6"/>
+      </g>
+    </g>
+
+    <!-- 2. Pastel Ulir Renyah (Golden Fried Braided Edge Pastel) -->
+    <g transform="translate(370, 145)">
+      <!-- Body -->
+      <path d="M-60 15 C-50 -35 30 -35 55 15 C20 30 -30 30 -60 15 Z" fill="#D97706" stroke="#B45309" stroke-width="2"/>
+      <path d="M-45 10 C-35 -20 25 -20 42 10 C15 18 -20 18 -45 10 Z" fill="#F59E0B"/>
+      <!-- Braided crust edge -->
+      <path d="M-62 14 C-58 20 -50 22 -45 16 C-40 22 -32 24 -27 18 C-22 24 -14 24 -9 18 C-4 24 4 24 9 18 C14 24 22 24 27 18 C32 24 40 22 45 16 C50 20 58 18 60 12" stroke="#92400E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <!-- Green Chili Padi (Cabe Rawit Hijau) -->
+      <path d="M-25 25 Q-10 32 10 28 Q0 24 -25 25 Z" fill="#15803D" stroke="#166534" stroke-width="1"/>
+      <path d="M10 28 Q20 30 26 34" stroke="#15803D" stroke-width="2" fill="none"/>
+    </g>
+
+    <!-- 3. Dadar Gulung Pandan Hijau with grated coconut filling -->
+    <g transform="translate(175, 290)">
+      <rect x="-65" y="-18" width="130" height="38" rx="14" fill="#22C55E" stroke="#15803D" stroke-width="2"/>
+      <path d="M-45 -8 Q-25 -2 -5 -8 Q15 -2 35 -8" stroke="#86EFAC" stroke-width="2.5" fill="none"/>
+      <path d="M-35 8 Q-15 14 5 8 Q25 14 45 8" stroke="#86EFAC" stroke-width="2.5" fill="none"/>
+      <!-- Enten-enten kelapa oozing at end -->
+      <ellipse cx="65" cy="0" rx="6" ry="14" fill="#78350F"/>
+      <circle cx="66" cy="-3" r="1.5" fill="#FEF08A"/>
+      <circle cx="64" cy="4" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- 4. Lemper Ayam Daun Pisang (Banana Leaf Wrapped Sticky Rice) -->
+    <g transform="translate(370, 290)">
+      <rect x="-55" y="-22" width="110" height="44" rx="10" fill="#2D6A4F" stroke="#1B4332" stroke-width="2"/>
+      <path d="M-40 -22 L-35 22" stroke="#40916C" stroke-width="2"/>
+      <path d="M0 -22 L2 22" stroke="#52B788" stroke-width="2.5"/>
+      <path d="M35 -22 L32 22" stroke="#40916C" stroke-width="2"/>
+      <!-- Toothpicks -->
+      <rect x="-52" y="-26" width="4" height="10" rx="1" fill="#D4A373"/>
+      <rect x="48" y="-26" width="4" height="10" rx="1" fill="#D4A373"/>
+      <!-- Sticky rice visible at ends -->
+      <ellipse cx="-55" cy="0" rx="4" ry="12" fill="#FAF8F5"/>
+      <ellipse cx="55" cy="0" rx="4" ry="12" fill="#FAF8F5"/>
+      <!-- Red brand band label -->
+      <rect x="-14" y="-22" width="28" height="44" fill="#C58B38"/>
+      <text x="0" y="4" font-family="'Roboto', sans-serif" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle">LEMPER</text>
+    </g>
+
+    <!-- Air Mineral Gelas in Center -->
+    <g transform="translate(270, 220)">
+      <ellipse cx="0" cy="0" r="18" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+      <ellipse cx="0" cy="0" r="12" fill="#BAE6FD"/>
+      <path d="M-6 -4 Q0 -8 6 -4" stroke="#0284C7" stroke-width="1.5" fill="none"/>
+    </g>
+  </g>
+</svg>

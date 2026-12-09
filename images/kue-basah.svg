@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="trayWarm" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="70%" stop-color="#F7EEDC"/>
+      <stop offset="100%" stop-color="#EADBCE"/>
+    </radialGradient>
+    <linearGradient id="dadarGreen1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="35%" stop-color="#22C55E"/>
+      <stop offset="80%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="dadarGreen2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="40%" stop-color="#22C55E"/>
+      <stop offset="85%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="gulaKelapa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="60%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+    <filter id="rollShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#14532D" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#trayWarm)"/>
+
+  <!-- Clear Tray Liner / Packaging Bed -->
+  <g filter="url(#rollShadow)">
+    <rect x="60" y="40" width="480" height="370" rx="20" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="3"/>
+    <rect x="70" y="50" width="460" height="350" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+    <!-- Arranged Rows of Emerald Green Dadar Gulung (as in screenshot) -->
+
+    <!-- TOP ROW: 5 Vertical Rolls -->
+    <!-- Roll T1 -->
+    <g transform="translate(115, 135)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen1)" stroke="#15803D" stroke-width="2"/>
+      <!-- Lacy pores pattern -->
+      <path d="M-22 -40 Q-5 -30 15 -42" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-15 -10 Q5 0 22 -12" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-20 25 Q0 35 18 20" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <!-- Enten-enten tip peeking -->
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="-6" cy="62" r="1.5" fill="#FEF08A"/>
+      <circle cx="5" cy="63" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll T2 -->
+    <g transform="translate(208, 135)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen2)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-20 -35 Q-2 -25 18 -38" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M-18 5 Q2 15 20 2" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M-15 38 Q5 46 16 34" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="-4" cy="62" r="1.5" fill="#FEF08A"/>
+      <circle cx="7" cy="63" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll T3 (Center) -->
+    <g transform="translate(300, 135)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen1)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-22 -40 Q-5 -30 15 -42" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-15 -10 Q5 0 22 -12" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-20 25 Q0 35 18 20" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="-5" cy="62" r="1.5" fill="#FEF08A"/>
+      <circle cx="6" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll T4 -->
+    <g transform="translate(392, 135)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen2)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-20 -35 Q-2 -25 18 -38" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M-18 5 Q2 15 20 2" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="0" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll T5 -->
+    <g transform="translate(485, 135)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen1)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-22 -40 Q-5 -30 15 -42" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-15 -10 Q5 0 22 -12" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+    </g>
+
+    <!-- BOTTOM ROW: 5 Vertical Rolls -->
+    <!-- Roll B1 -->
+    <g transform="translate(115, 295)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen2)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-20 -35 Q-2 -25 18 -38" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M-18 5 Q2 15 20 2" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="-5" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll B2 -->
+    <g transform="translate(208, 295)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen1)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-22 -40 Q-5 -30 15 -42" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-15 -10 Q5 0 22 -12" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="4" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll B3 -->
+    <g transform="translate(300, 295)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen2)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-20 -35 Q-2 -25 18 -38" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <path d="M-18 5 Q2 15 20 2" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="-6" cy="62" r="1.5" fill="#FEF08A"/>
+      <circle cx="5" cy="63" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll B4 -->
+    <g transform="translate(392, 295)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen1)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-22 -40 Q-5 -30 15 -42" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <path d="M-15 -10 Q5 0 22 -12" stroke="#86EFAC" stroke-width="2.5" fill="none" opacity="0.8"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="0" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+
+    <!-- Roll B5 -->
+    <g transform="translate(485, 295)">
+      <rect x="-35" y="-65" width="70" height="130" rx="22" fill="url(#dadarGreen2)" stroke="#15803D" stroke-width="2"/>
+      <path d="M-20 -35 Q-2 -25 18 -38" stroke="#BBF7D0" stroke-width="2.5" fill="none" opacity="0.9"/>
+      <ellipse cx="0" cy="62" rx="20" ry="6" fill="url(#gulaKelapa)"/>
+      <circle cx="3" cy="62" r="1.5" fill="#FEF08A"/>
+    </g>
+  </g>
+</svg>

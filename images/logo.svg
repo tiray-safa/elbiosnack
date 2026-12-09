@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="logoBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3D1D0F"/>
+      <stop offset="85%" stop-color="#241007"/>
+      <stop offset="100%" stop-color="#180A04"/>
+    </radialGradient>
+    <linearGradient id="goldRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B068"/>
+      <stop offset="50%" stop-color="#C58B38"/>
+      <stop offset="100%" stop-color="#A56E24"/>
+    </linearGradient>
+    <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Dark Seal -->
+  <circle cx="100" cy="100" r="92" fill="url(#logoBg)" stroke="#C58B38" stroke-width="3.5" filter="url(#logoShadow)"/>
+  <circle cx="100" cy="100" r="84" fill="none" stroke="#E2B068" stroke-width="1.2" stroke-dasharray="3,3" opacity="0.8"/>
+
+  <!-- Chef Hat / Steamer Dome in Center -->
+  <g transform="translate(100, 72) scale(0.85)">
+    <!-- Chef Hat cloud peaks -->
+    <path d="M-28,10 C-36,0 -30,-18 -15,-18 C-12,-28 12,-28 15,-18 C30,-18 36,0 28,10 Z" fill="#FFFDF8"/>
+    <path d="M-22,10 L22,10 L18,18 L-18,18 Z" fill="#EADCCB"/>
+    <rect x="-16" y="13" width="32" height="2.5" rx="1.2" fill="#C58B38"/>
+    <!-- Cute heart / wheat sprig -->
+    <path d="M-6,-2 Q0,-12 6,-2 Q0,6 -6,-2 Z" fill="#C58B38" opacity="0.9"/>
+  </g>
+
+  <!-- Banner Ribbon for Brand Name -->
+  <g transform="translate(100, 126)">
+    <!-- Ribbon tails -->
+    <path d="M-82,-2 L-68,-14 L-68,14 Z" fill="#8C5C1E"/>
+    <path d="M82,-2 L68,-14 L68,14 Z" fill="#8C5C1E"/>
+    <!-- Main Ribbon Body -->
+    <rect x="-72" y="-14" width="144" height="28" rx="6" fill="url(#goldRibbon)" stroke="#FFFDF8" stroke-width="1.2"/>
+    <text x="0" y="5" font-family="'Playfair Display', Georgia, serif" font-size="16" font-weight="700" fill="#241007" text-anchor="middle" letter-spacing="1">elbiosnack</text>
+  </g>
+
+  <!-- Subtitle Location -->
+  <text x="100" y="160" font-family="'Roboto', sans-serif" font-size="8.5" font-weight="600" fill="#E2B068" text-anchor="middle" letter-spacing="2">KARANGANYAR</text>
+  <circle cx="42" cy="157" r="1.8" fill="#C58B38"/>
+  <circle cx="158" cy="157" r="1.8" fill="#C58B38"/>
+</svg>

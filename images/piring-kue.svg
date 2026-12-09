@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="100%" height="100%">
+  <defs>
+    <filter id="plateShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#5C3B1E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Oval Ceramic Serving Plate -->
+  <g filter="url(#plateShadow)">
+    <!-- Outer Plate Rim -->
+    <ellipse cx="160" cy="115" rx="135" ry="72" fill="#FFFFFF" stroke="#DBC3A8" stroke-width="7"/>
+    <!-- Inner Dish Bed -->
+    <ellipse cx="160" cy="115" rx="108" ry="52" fill="#FAF5ED" stroke="#EAD7C3" stroke-width="2"/>
+    <!-- Soft Glaze Reflection -->
+    <path d="M 70,110 Q 160,82 250,110" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.6"/>
+  </g>
+
+  <!-- Assorted Traditional Indonesian Kuih on Plate -->
+
+  <!-- 1. Dadar Gulung / Kue Gulung Pandan (Top Center) -->
+  <g transform="translate(130, 92) rotate(-8)">
+    <rect x="-35" y="-14" width="70" height="28" rx="12" fill="#489B53" stroke="#2D6A35" stroke-width="2"/>
+    <path d="M -20,-10 Q -10,0 -20,10" stroke="#68BD74" stroke-width="2" fill="none"/>
+    <path d="M -2,-12 Q 8,0 -2,12" stroke="#68BD74" stroke-width="2" fill="none"/>
+    <path d="M 16,-10 Q 24,0 16,10" stroke="#68BD74" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- 2. White Square Kuih / Tahu Gurih (Right Top) -->
+  <g transform="translate(205, 88)">
+    <rect x="-16" y="-16" width="32" height="32" rx="4" fill="#FFFFFF" stroke="#D1BEA8" stroke-width="2.5"/>
+    <path d="M -12,-12 L 12,-12 L 12,12" stroke="#FAF2E6" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- 3. Brown Sweet Gemblong / Tahu Goreng (Right Bottom) -->
+  <g transform="translate(195, 126)">
+    <ellipse cx="0" cy="0" rx="25" ry="17" fill="#C07730" stroke="#8C4E15" stroke-width="2.5"/>
+    <ellipse cx="-4" cy="-3" rx="18" ry="10" fill="#D38C44" opacity="0.7"/>
+    <path d="M -8,-6 Q 4,-10 12,-4" stroke="#FDE68A" stroke-width="2" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- 4. Trio of Fresh Green Klepon (Left Center) -->
+  <!-- Klepon 1 -->
+  <g transform="translate(95, 96)">
+    <circle cx="0" cy="0" r="13" fill="#4E9944" stroke="#2E6925" stroke-width="2"/>
+    <!-- Coconut flakes -->
+    <circle cx="-4" cy="-4" r="1.5" fill="#FFFFFF"/>
+    <circle cx="3" cy="-2" r="1.5" fill="#FFFFFF"/>
+    <circle cx="-1" cy="4" r="1.5" fill="#FFFFFF"/>
+  </g>
+  <!-- Klepon 2 -->
+  <g transform="translate(122, 118)">
+    <circle cx="0" cy="0" r="14" fill="#5AA650" stroke="#2E6925" stroke-width="2"/>
+    <circle cx="-4" cy="-3" r="1.5" fill="#FFFFFF"/>
+    <circle cx="4" cy="-1" r="1.5" fill="#FFFFFF"/>
+    <circle cx="0" cy="4" r="1.5" fill="#FFFFFF"/>
+  </g>
+  <!-- Klepon 3 -->
+  <g transform="translate(98, 128)">
+    <circle cx="0" cy="0" r="13" fill="#458E3C" stroke="#2E6925" stroke-width="2"/>
+    <circle cx="-3" cy="-2" r="1.5" fill="#FFFFFF"/>
+    <circle cx="3" cy="2" r="1.5" fill="#FFFFFF"/>
+    <circle cx="-1" cy="5" r="1.5" fill="#FFFFFF"/>
+  </g>
+</svg>

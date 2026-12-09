@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="favBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B2500"/>
+      <stop offset="100%" stop-color="#5A1500"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#favBg)"/>
+  <!-- Cloche / Dome cover symbolizing catering delicacies -->
+  <path d="M14 42 C14 26 22 18 32 18 C42 18 50 26 50 42 Z" fill="#FBF8F3"/>
+  <ellipse cx="32" cy="17" rx="3.5" ry="3.5" fill="url(#gold)"/>
+  <path d="M12 43 C12 42 14 42 16 42 L48 42 C50 42 52 42 52 43 L50 46 C50 47 48 48 45 48 L19 48 C16 48 14 47 14 46 Z" fill="url(#gold)"/>
+  <!-- Decorative leaf / warm smile -->
+  <path d="M26 33 Q32 38 38 33" stroke="#8B2500" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <circle cx="27" cy="28" r="1.5" fill="#8B2500"/>
+  <circle cx="37" cy="28" r="1.5" fill="#8B2500"/>
+</svg>
