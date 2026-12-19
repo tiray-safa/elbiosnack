@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak &amp; Layanan Pelanggan | elbiosnack</title>
+  <meta name="description" content="Hubungi dapur elbiosnack Karanganyar untuk pemesanan snack box, nasi box, konsultasi budget, dan layanan pelanggan.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO HEADER KONTAK -->
+    <section class="contact-hero">
+      <div class="wrap">
+        <p class="contact-breadcrumb">Pusat Bantuan &amp; Layanan Pelanggan • Karanganyar, Jawa Tengah</p>
+        <h1 class="contact-hero-title">Hubungi Kami &amp; <span>Layanan Pelanggan</span></h1>
+        <p class="contact-hero-desc">
+          Ajukan pertanyaan paket sesuai anggaran (budget), konfirmasi jadwal pengiriman acara, maupun laporan kualitas sajian &amp; kemasan secara terstruktur langsung ke dapur elbiosnack.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT: FORMULIR PENUH, INFO DI BAWAH -->
+    <section class="contact-main-section">
+      <div class="wrap contact-stack">
+
+        <!-- KARTU 1: FORMULIR INTERAKTIF (LEBAR PENUH) -->
+        <div class="contact-card form-card">
+          <div class="form-card-header">
+            <div>
+              <h2>Formulir Layanan &amp; Komplain Pelanggan</h2>
+              <p>Pilih kategori di bawah ini — isi formulir otomatis menyesuaikan kebutuhan Anda.</p>
+            </div>
+            <span class="badge-garansi">RESPON 1×24 JAM</span>
+          </div>
+
+          <form id="elbio-complaint-form">
+            <!-- STEP 1: KATEGORI LAYANAN -->
+            <div class="form-step">
+              <div class="step-header-row">
+                <label class="step-label">1. Pilih Kategori Layanan <span class="req">*</span></label>
+                <span class="selected-counter" id="active-topic-badge">Aktif: Komplain Sajian &amp; Kemasan</span>
+              </div>
+              <div class="topic-grid" id="topic-selector">
+                <button type="button" class="topic-btn active" data-topic="komplain">
+                  <strong>Komplain Sajian &amp; Kemasan</strong>
+                  <span>Kualitas kue/lauk, kemasan penyok, atau jumlah kurang</span>
+                </button>
+                <button type="button" class="topic-btn" data-topic="tanya">
+                  <strong>Tanya Menu &amp; Custom Budget</strong>
+                  <span>Konsultasi paket snack box &amp; nasi box sesuai anggaran</span>
+                </button>
+                <button type="button" class="topic-btn" data-topic="jadwal">
+                  <strong>Pengiriman &amp; Jadwal Acara</strong>
+                  <span>Perubahan jam antar, alamat lokasi, atau ambil di dapur</span>
+                </button>
+                <button type="button" class="topic-btn" data-topic="ulasan">
+                  <strong>Ulasan &amp; Saran Pelanggan</strong>
+                  <span>Testimoni kepuasan acara atau masukan rasa</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 2: KONTEN DINAMIS SESUAI KATEGORI -->
+            <div class="form-step">
+              <!-- PANEL A: KOMPLAIN SAJIAN & KEMASAN -->
+              <div class="topic-panel" id="panel-komplain">
+                <div class="step-header-row">
+                  <label class="step-label">2. Pilih Produk Terkait (Bisa Pilih Lebih dari Satu)</label>
+                  <span class="selected-counter" id="selected-product-info">Dipilih (0) produk</span>
+                </div>
+
+                <div class="product-filter-pills" id="contact-product-filters">
+                  <button type="button" class="filter-pill active" data-cat="all">Semua Menu (20)</button>
+                  <button type="button" class="filter-pill" data-cat="kue">Kue Satuan (10)</button>
+                  <button type="button" class="filter-pill" data-cat="snack">Snack Box &amp; Mika (5)</button>
+                  <button type="button" class="filter-pill" data-cat="nasi">Nasi Box (5)</button>
+                </div>
+
+                <div class="complaint-products-grid" id="complaint-products-grid"></div>
+
+                <label class="step-label" style="margin-top:22px;">3. Detail Keluhan &amp; Solusi yang Diharapkan</label>
+                <div class="checkbox-issues-grid" id="issue-checkboxes">
+                  <label class="issue-check-card">
+                    <input type="checkbox" value="Sajian kurang hangat / tekstur kue kurang pas">
+                    <span>Sajian kurang hangat / tekstur kue kurang pas</span>
+                  </label>
+                  <label class="issue-check-card">
+                    <input type="checkbox" value="Isi snack box / nasi box tertukar atau kurang">
+                    <span>Isi snack box / nasi box tertukar atau kurang</span>
+                  </label>
+                  <label class="issue-check-card">
+                    <input type="checkbox" value="Kemasan box / mika penyok atau bocor saat diterima">
+                    <span>Kemasan box / mika penyok atau bocor saat diterima</span>
+                  </label>
+                  <label class="issue-check-card">
+                    <input type="checkbox" value="Keterlambatan pengiriman atau miskomunikasi jadwal">
+                    <span>Keterlambatan pengiriman atau miskomunikasi jadwal</span>
+                  </label>
+                </div>
+
+                <div class="two-col-inputs" style="margin-top:16px;">
+                  <div>
+                    <label class="sub-label">Solusi yang Diajukan (Diverifikasi Tim Dapur)</label>
+                    <select id="solusi-select" class="form-input">
+                      <option value="Penggantian Porsi yang Kurang / Bermasalah">Penggantian Porsi yang Kurang / Bermasalah</option>
+                      <option value="Penyesuaian Biaya (Khusus Jumlah Kurang)">Penyesuaian Biaya (Khusus Jumlah Kurang)</option>
+                      <option value="Diskon untuk Pesanan Berikutnya">Diskon untuk Pesanan Berikutnya</option>
+                      <option value="Konfirmasi & Penjelasan Admin Dapur">Konfirmasi &amp; Penjelasan Admin Dapur</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="sub-label">Tanggal Acara / Kode Pesanan (Opsional)</label>
+                    <input type="text" id="order-code" class="form-input" placeholder="Cth: ELB-2026-12 / Acara 20 Des">
+                  </div>
+                </div>
+              </div>
+
+              <!-- PANEL B: TANYA MENU & CUSTOM BUDGET -->
+              <div class="topic-panel" id="panel-tanya" style="display:none;">
+                <label class="step-label">2. Rencana Pesanan &amp; Konsultasi Budget</label>
+                <div class="two-col-inputs">
+                  <div>
+                    <label class="sub-label">Jenis Menu yang Ingin Dikonsultasikan</label>
+                    <select id="tanya-jenis" class="form-input">
+                      <option value="Snack Box (Rp8.000 – Rp18.000)">Snack Box (Rp8.000 – Rp18.000)</option>
+                      <option value="Nasi Box (Rp12.000 – Rp25.000)">Nasi Box (Rp12.000 – Rp25.000)</option>
+                      <option value="Kue Satuan / Jajanan Pasar (Rp1.500 – Rp3.500)">Kue Satuan / Jajanan Pasar (Rp1.500 – Rp3.500)</option>
+                      <option value="Onde-onde Ketawa Mika (Rp5.000)">Onde-onde Ketawa Mika (Rp5.000)</option>
+                      <option value="Kombinasi Snack Box & Nasi Box">Kombinasi Snack Box &amp; Nasi Box</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="sub-label">Perkiraan Tanggal Acara (Min. H-3 / H-4)</label>
+                    <input type="date" id="tanya-tanggal" class="form-input">
+                  </div>
+                  <div>
+                    <label class="sub-label">Perkiraan Jumlah Porsi / Box</label>
+                    <input type="number" id="tanya-jumlah" class="form-input" min="1" placeholder="Cth: 50 box / 100 pcs">
+                  </div>
+                  <div>
+                    <label class="sub-label">Perkiraan Budget (Total / Per Box)</label>
+                    <input type="text" id="tanya-budget" class="form-input" placeholder="Cth: Rp10.000/box atau Total Rp500.000">
+                  </div>
+                </div>
+                <label class="sub-label">Menu Spesifik yang Diinginkan (Opsional)</label>
+                <input type="text" id="tanya-menu-spesifik" class="form-input" placeholder="Cth: Arem-arem, sosis solo, dadar gulung, atau paket nasi bakar">
+              </div>
+
+              <!-- PANEL C: PENGIRIMAN & JADWAL ACARA -->
+              <div class="topic-panel" id="panel-jadwal" style="display:none;">
+                <label class="step-label">2. Detail Perubahan Pengiriman &amp; Jadwal</label>
+                <div class="two-col-inputs">
+                  <div>
+                    <label class="sub-label">Jenis Perubahan / Keperluan</label>
+                    <select id="jadwal-jenis" class="form-input">
+                      <option value="Perubahan Jam Antar">Perubahan Jam Antar</option>
+                      <option value="Perubahan Tanggal Acara">Perubahan Tanggal Acara</option>
+                      <option value="Perubahan Alamat Lokasi">Perubahan Alamat Lokasi</option>
+                      <option value="Ubah ke Ambil Langsung di Dapur">Ubah ke Ambil Langsung di Dapur</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="sub-label">Tanggal Acara / Kode Pesanan</label>
+                    <input type="text" id="jadwal-kode" class="form-input" placeholder="Cth: 25 Des 2026 / atas nama Ibu Ani">
+                  </div>
+                  <div>
+                    <label class="sub-label">Tanggal &amp; Jam yang Diinginkan</label>
+                    <input type="text" id="jadwal-waktu" class="form-input" placeholder="Cth: Minggu, pukul 07.30 WIB">
+                  </div>
+                  <div>
+                    <label class="sub-label">Alamat Pengiriman / Patokan Lokasi</label>
+                    <input type="text" id="jadwal-alamat" class="form-input" placeholder="Cth: Jl. Lawu No. 10, dekat Masjid Agung">
+                  </div>
+                </div>
+              </div>
+
+              <!-- PANEL D: ULASAN & SARAN PELANGGAN -->
+              <div class="topic-panel" id="panel-ulasan" style="display:none;">
+                <label class="step-label">2. Detail Ulasan atau Saran</label>
+                <div class="two-col-inputs">
+                  <div>
+                    <label class="sub-label">Kategori Ulasan / Saran</label>
+                    <select id="ulasan-kategori" class="form-input">
+                      <option value="Testimoni Kepuasan Acara">Testimoni Kepuasan Acara</option>
+                      <option value="Masukan Rasa & Kualitas">Masukan Rasa &amp; Kualitas</option>
+                      <option value="Masukan Kemasan & Pelayanan">Masukan Kemasan &amp; Pelayanan</option>
+                      <option value="Usul Menu Baru">Usul Menu Baru</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="sub-label">Menu yang Pernah Dipesan (Opsional)</label>
+                    <select id="ulasan-menu" class="form-input">
+                      <option value="Semua / Umum">— Pilih menu (opsional) —</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 3: DATA PELANGGAN & PENILAIAN -->
+            <div class="form-step" style="border-bottom:0;margin-bottom:10px;padding-bottom:8px;">
+              <label class="step-label" id="step-data-label">4. Data Pelanggan &amp; Pesan Lengkap</label>
+              <div class="two-col-inputs">
+                <div>
+                  <label class="sub-label">Nama Lengkap <span class="req">*</span></label>
+                  <input type="text" id="cust-name" class="form-input" required placeholder="Contoh: Ibu Suryani">
+                </div>
+                <div>
+                  <label class="sub-label">Nomor WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="cust-wa" class="form-input" required placeholder="Contoh: 081234567890">
+                </div>
+              </div>
+
+              <div class="rating-row" id="rating-wrapper">
+                <span>Penilaian Kepuasan Layanan:</span>
+                <div class="star-rating" id="star-rating">
+                  <button type="button" class="star active" data-val="1">★</button>
+                  <button type="button" class="star active" data-val="2">★</button>
+                  <button type="button" class="star active" data-val="3">★</button>
+                  <button type="button" class="star active" data-val="4">★</button>
+                  <button type="button" class="star active" data-val="5">★</button>
+                </div>
+                <strong id="rating-text">(5/5)</strong>
+              </div>
+
+              <label class="sub-label" id="cust-msg-label">Ceritakan Detail Keluhan / Pesan Anda <span class="req">*</span></label>
+              <textarea id="cust-message" class="form-input" rows="4" required placeholder="Tuliskan kronologi atau detail kebutuhan Anda secara lengkap..."></textarea>
+            </div>
+
+            <!-- TOMBOL KIRIM -->
+            <div class="form-actions">
+              <button type="submit" class="btn-submit-primary" id="btn-submit-main">Kirim Laporan &amp; Simpan Tiket →</button>
+              <button type="button" id="btn-send-wa-direct" class="btn-submit-wa">Kirim Langsung via WhatsApp</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- BAGIAN BAWAH (LEBAR PENUH): BANTUAN CEPAT & JAMINAN PENYELESAIAN -->
+        <div class="contact-bottom-grid">
+          <div class="contact-card info-card">
+            <p class="eyebrow-gold">BANTUAN CEPAT &amp; PENGADUAN</p>
+            <h3>Dapur Resmi elbiosnack</h3>
+
+            <div class="info-item">
+              <strong>WhatsApp Admin &amp; Pemesanan</strong>
+              <p id="cfg-wa-display">0882-1198-4245 (Fast Response)</p>
+            </div>
+            <div class="info-item">
+              <strong>Jam Operasional Dapur</strong>
+              <p>Setiap Hari • 08.00 – 20.00 WIB (Order Min. H-3 / H-4)</p>
+            </div>
+            <div class="info-item">
+              <strong>Alamat Dapur Produksi</strong>
+              <p>Jl. Pendem Kulon No. 14, Karanganyar, Jawa Tengah</p>
+            </div>
+
+            <a data-wa="Halo admin elbiosnack, saya ingin bertanya seputar pesanan." target="_blank" rel="noopener" class="btn-wa-full">
+              Chat Langsung via WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-card guarantee-card">
+            <p class="eyebrow-gold">ALUR PENANGANAN</p>
+            <h3>Jaminan Penyelesaian Dapur</h3>
+            <p class="muted-small">Alur penanganan transparan untuk setiap pelanggan:</p>
+            <div class="step-mini">
+              <span class="num">01</span>
+              <div>
+                <strong>Pilih Kategori &amp; Detail</strong>
+                <p>Tentukan kategori layanan, menu terkait, serta rincian kebutuhan atau kendala Anda.</p>
+              </div>
+            </div>
+            <div class="step-mini">
+              <span class="num">02</span>
+              <div>
+                <strong>Verifikasi Tim Dapur</strong>
+                <p>Admin memeriksa riwayat pesanan dan jadwal produksi acara Anda.</p>
+              </div>
+            </div>
+            <div class="step-mini">
+              <span class="num">03</span>
+              <div>
+                <strong>Solusi Tuntas 1×24 Jam</strong>
+                <p>Penggantian porsi bermasalah, penyesuaian biaya untuk jumlah kurang, atau diskon pesanan berikutnya sesuai hasil verifikasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIWAYAT TIKET (LEBAR PENUH) -->
+        <div class="contact-card ticket-history-card">
+          <div class="step-header-row">
+            <h3>Riwayat Pengajuan Tiket</h3>
+            <span class="badge-count" id="ticket-total-badge">0 Tiket</span>
+          </div>
+          <div id="ticket-history-list" class="ticket-history-list">
+            <p class="empty-ticket-msg">Belum ada tiket diajukan. Laporan atau pertanyaan yang Anda kirim akan tersimpan di sini.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/kontak.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

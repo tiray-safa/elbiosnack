@@ -132,7 +132,7 @@ window.MENU_DATA = [
   "min": 3,
   "step": 1,
   "desc": "Manis renyahnya onde-onde bercampur gurihnya mentega dan biji wijen dalam kemasan mika higienis.",
-  "image": "images/onde-onde.jpg"
+  "image": "images/onde-mika.jpg"
  },
  {
   "id": 12,
@@ -180,7 +180,7 @@ window.MENU_DATA = [
   "min": 50,
   "step": 10,
   "desc": "Paket premium 4 kue istimewa (Arem-arem, Tahu bakso, Dadar gulung, Talam) + permen + air mineral.",
-  "image": "images/snack-special.jpg"
+  "image": "images/snack-spesial.jpg"
  },
  {
   "id": 16,

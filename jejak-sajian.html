@@ -14,27 +14,46 @@
 <body>
 <div id="site-header"></div>
 <main>
-  <div class="page-head">
-    <div class="wrap">
-      <h1>Jejak Sajian</h1>
-      <p>Intip proses pengolahan di dapur kami dan beragam acara yang telah kami layani.</p>
-    </div>
-  </div>
-
-  <!-- SECTION VIDEO DAPUR -->
-  <section class="dark">
+  <!-- SECTION VIDEO DAPUR (BESAR & AUTOPLAY) -->
+  <section class="dark" style="padding:16px 0 48px">
     <div class="wrap" style="text-align:center">
       <p class="eyebrow" style="color:#F3C87A;">Dapur Rumahan Higienis</p>
       <h2>Intip Dapur Kami</h2>
       <p class="lead" style="margin:0 auto 28px">Semua nasi bakar, lauk, dan kue basah dimasak segar di dapur rumahan yang bersih dengan bahan pilihan.</p>
-      
-      <div class="media" id="video-dapur" style="max-width:420px;margin:0 auto;border-radius:16px;overflow:hidden;border:2px solid #C58B38;box-shadow:0 16px 40px rgba(0,0,0,0.45);background:#1b0d07;">
-        <video controls playsinline preload="metadata" poster="images/sambal-matah.jpg" style="width:100%;display:block;max-height:640px;object-fit:cover;">
+
+      <div class="media video-showcase" id="video-dapur">
+        <video id="dapur-vid" autoplay muted loop playsinline poster="images/sambal-matah.jpg">
           <source src="images/video_1.mp4" type="video/mp4">
           Browser Anda tidak mendukung pemutar video HTML5.
         </video>
+        <div class="video-overlay">
+          <div class="video-caption">
+            <span>DAPUR RUMAHAN ELBIOSNACK</span>
+            <h3>Proses pembuatan Nasi Bakar Suwir Pedas Gurih segar setiap hari.</h3>
+          </div>
+          <div class="video-btns">
+            <button type="button" id="btn-vid-toggle">Jeda</button>
+            <button type="button" id="btn-vid-mute">Suara Mati</button>
+          </div>
+        </div>
       </div>
-      <p style="margin-top:14px;font-size:14px;color:#E8D8C3;">Proses pembuatan Nasi Bakar Suwir Pedas Gurih di dapur elbiosnack Karanganyar.</p>
+
+      <script>
+        (function () {
+          var v = document.getElementById("dapur-vid");
+          var bPlay = document.getElementById("btn-vid-toggle");
+          var bMute = document.getElementById("btn-vid-mute");
+          if (!v) return;
+          bPlay.onclick = function () {
+            if (v.paused) { v.play(); bPlay.textContent = "Jeda"; }
+            else { v.pause(); bPlay.textContent = "Putar"; }
+          };
+          bMute.onclick = function () {
+            v.muted = !v.muted;
+            bMute.textContent = v.muted ? "Suara Mati" : "Suara Hidup";
+          };
+        })();
+      </script>
     </div>
   </section>
 
@@ -63,7 +82,7 @@
         </article>
 
         <article class="card">
-          <div class="ph"><img src="images/hero-kue.jpg" alt="Aneka jajanan pasar tasyakuran" loading="lazy"></div>
+          <div class="ph"><img src="images/kue-pasar.jpg" alt="Aneka jajanan pasar tasyakuran" loading="lazy"></div>
           <div class="cb">
             <h3>kue tradisional</h3>
             <p>Aneka jajanan pasar tradisional manis dan gurih untuk hantaran syukuran keluarga, perpisahan sekolah, maupun hajatan.</p>
@@ -71,7 +90,7 @@
         </article>
 
         <article class="card">
-          <div class="ph"><img src="images/onde-onde.jpg" onerror="this.src='images/hero-kue.jpg'" alt="Onde-onde ketawa kemasan mika" loading="lazy"></div>
+          <div class="ph"><img src="images/mini-mika.jpg" onerror="this.src='images/hero-kue.jpg'" alt="Onde-onde ketawa kemasan mika" loading="lazy"></div>
           <div class="cb">
             <h3>Camilan Mika &amp; Hantaran</h3>
             <p>Onde-onde ketawa renyah-empuk dalam kemasan mika praktis Rp5.000 (minimal order 3 mika) untuk suguhan tamu di rumah.</p>
@@ -79,7 +98,7 @@
         </article>
 
         <article class="card">
-          <div class="ph"><img src="images/nasi-kuning.jpg" onerror="this.src='images/hero-nasi.jpg'" alt="Tumpeng mini dan nasi kuning" loading="lazy"></div>
+          <div class="ph"><img src="images/kuning-box.jpg" onerror="this.src='images/hero-nasi.jpg'" alt="Tumpeng mini dan nasi kuning" loading="lazy"></div>
           <div class="cb">
             <h3>nasi kuning box</h3>
             <p>Nasi kuning pulen gurih santan dengan hiasan cantik dan lauk komplit untuk acara ulang tahun anak maupun syukuran kantor.</p>
